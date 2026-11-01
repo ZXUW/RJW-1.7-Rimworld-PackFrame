@@ -13,8 +13,18 @@
 			<keys>
 				<li>Blueprint_Bed</li>
 				<li>Frame_ASF_VeryBigShelf</li>
+				<li>Bed</li>
+				<li>Blueprint_SchoolDesk</li>
+				<li>ElectricStove</li>
+				<li>Alien_Miho</li>
+				<li>Frame_RT_M2A3_Vehicle_Blueprint</li>
 			</keys>
 			<values>
+				<li />
+				<li />
+				<li />
+				<li />
+				<li />
 				<li />
 				<li />
 			</values>

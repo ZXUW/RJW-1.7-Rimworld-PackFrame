@@ -1,0 +1,27 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="VisceralAnatomy.VisceralSettings">
+		<superGore>True</superGore>
+		<goreBreasts2>True</goreBreasts2>
+		<goreGuts>True</goreGuts>
+		<goreUterus>True</goreUterus>
+		<goreTorture>True</goreTorture>
+		<goreAsked>True</goreAsked>
+		<goreOrgans>True</goreOrgans>
+		<goreHanging>True</goreHanging>
+		<goreEyeHang>True</goreEyeHang>
+		<goreFloorGut>True</goreFloorGut>
+		<goreAskedVersion>4</goreAskedVersion>
+		<crowsOn>False</crowsOn>
+		<heavyKillShake>True</heavyKillShake>
+		<screamDb>1</screamDb>
+		<stakeGuts>True</stakeGuts>
+		<maggots>True</maggots>
+		<replacedOn />
+		<replacedOff />
+		<raceGore>
+			<keys />
+			<values />
+		</raceGore>
+	</ModSettings>
+</SettingsBlock>

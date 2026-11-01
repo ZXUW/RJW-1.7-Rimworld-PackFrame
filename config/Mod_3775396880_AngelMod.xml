@@ -1,0 +1,39 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<SettingsBlock>
+	<ModSettings Class="Angel.AGModSettings">
+		<skillTuning>
+			<massivePressureRadius>1</massivePressureRadius>
+			<massivePressureRangeLow>40</massivePressureRangeLow>
+			<massivePressureRangeMid>60</massivePressureRangeMid>
+			<massivePressureRangeHigh>90</massivePressureRangeHigh>
+			<massivePressureDamageLow>30</massivePressureDamageLow>
+			<massivePressureDamageMid>40</massivePressureDamageMid>
+			<massivePressureDamageHigh>50</massivePressureDamageHigh>
+			<singularityDotDamageMid>1</singularityDotDamageMid>
+			<singularityDotDamageHigh>1</singularityDotDamageHigh>
+			<singularityBurstDamagePerW>0.100000001</singularityBurstDamagePerW>
+			<timeWarpCostW>10</timeWarpCostW>
+			<timeWarpDurationTicksPer100W>12000</timeWarpDurationTicksPer100W>
+			<emDisturbanceDamageLow>5</emDisturbanceDamageLow>
+			<emDisturbanceDamageMid>5</emDisturbanceDamageMid>
+			<emDisturbanceDamageHigh>5</emDisturbanceDamageHigh>
+			<assimilationCooldownTicks>180000</assimilationCooldownTicks>
+			<overloadDurationTicks>30000</overloadDurationTicks>
+			<overloadCooldownTicks>120000</overloadCooldownTicks>
+			<overloadFactorLow>0.800000012</overloadFactorLow>
+			<overloadFactorMid>0.600000024</overloadFactorMid>
+			<overloadFactorHigh>0.5</overloadFactorHigh>
+			<finalDefenseCostW>5</finalDefenseCostW>
+			<finalDefenseShieldLow>100</finalDefenseShieldLow>
+			<finalDefenseShieldMid>200</finalDefenseShieldMid>
+			<finalDefenseShieldHigh>400</finalDefenseShieldHigh>
+			<finalDefenseArmorLow>0.100000001</finalDefenseArmorLow>
+			<finalDefenseArmorMid>0.200000003</finalDefenseArmorMid>
+			<finalDefenseArmorHigh>0.300000012</finalDefenseArmorHigh>
+			<finalDefenseIncomingDamageLow>0.899999976</finalDefenseIncomingDamageLow>
+			<finalDefenseIncomingDamageMid>0.800000012</finalDefenseIncomingDamageMid>
+			<finalDefenseIncomingDamageHigh>0.699999988</finalDefenseIncomingDamageHigh>
+			<reinforcementsStrengthFactor>0.5</reinforcementsStrengthFactor>
+		</skillTuning>
+	</ModSettings>
+</SettingsBlock>

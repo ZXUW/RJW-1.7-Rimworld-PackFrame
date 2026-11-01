@@ -258,5 +258,6 @@
 		</alienSettingsDict>
 		<ApplyApparelPatchForMale>False</ApplyApparelPatchForMale>
 		<DontReplaceBodyTextureOnNude>True</DontReplaceBodyTextureOnNude>
+		<drawPubicHair>False</drawPubicHair>
 	</ModSettings>
 </SettingsBlock>

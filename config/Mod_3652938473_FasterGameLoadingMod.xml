@@ -63,7 +63,7 @@
 				<li>ASEL.ASELModExtension</li>
 			</values>
 		</loadedTypesByFullNameSinceLastSession>
-		<typeCacheAssemblyFingerprint>c486209271d5f11e321567839c686af7ca631e12f76c138a3a589450ce4ed64a</typeCacheAssemblyFingerprint>
+		<typeCacheAssemblyFingerprint>8040e9c1b5ed12d6ba6a9865809d5c715c528123517baa573f73828ec50472b0</typeCacheAssemblyFingerprint>
 		<modsInLastSession>
 			<li>brrainz.harmony</li>
 			<li>ilyvion.loadingprogress</li>
@@ -175,8 +175,6 @@
 			<li>adaptive.storage.framework</li>
 			<li>nuanki.adaptivestorageglobalsettings</li>
 			<li>nuanki.adaptivestorageglobalsettings.zh</li>
-			<li>adaptive.ideology.storage</li>
-			<li>duz.almosttherefork</li>
 			<li>meltup.beautifuloutdoors</li>
 			<li>lbmaian.begonemessage</li>
 			<li>wiri.compositableloadouts</li>
@@ -208,7 +206,6 @@
 			<li>chi.konpakuyoumu</li>
 			<li>chi.komeijikoishi</li>
 			<li>kahdeg.killfeed</li>
-			<li>mlie.largefactionbases</li>
 			<li>asf.deepstorage</li>
 			<li>zh.adaptive.storage.neolithic</li>
 			<li>zylle.mapdesigner</li>

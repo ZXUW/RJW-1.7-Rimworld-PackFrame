@@ -33,7 +33,7 @@
 		<cum_filth_multiplier>1</cum_filth_multiplier>
 		<sexneed_fix>True</sexneed_fix>
 		<sexneed_decay_rate>0.203424811</sexneed_decay_rate>
-		<Animal_mating_cooldown>12</Animal_mating_cooldown>
+		<Animal_mating_cooldown>100</Animal_mating_cooldown>
 		<nonFutaWomenRaping_MaxVulnerability>1.6003716</nonFutaWomenRaping_MaxVulnerability>
 		<rapee_MinVulnerability_human>0.502973974</rapee_MinVulnerability_human>
 		<male_nymph_chance>0</male_nymph_chance>

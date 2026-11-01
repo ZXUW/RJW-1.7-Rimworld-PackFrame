@@ -1,7 +1,7 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
 	<ModSettings Class="HatHairControl.HatHairControlSettings">
-		<lastSeenUpdateNoticeVersion>7</lastSeenUpdateNoticeVersion>
+		<lastSeenUpdateNoticeVersion>12</lastSeenUpdateNoticeVersion>
 		<showHairDefs>
 			<li>AM_FullyEnclosedHelmet</li>
 			<li>AM_NightVisionHelmet</li>
@@ -237,5 +237,6 @@
 		<alwaysHideDefs />
 		<renderBehindHairDefs />
 		<previewHatDefs />
+		<hairClipMasks />
 	</ModSettings>
 </SettingsBlock>

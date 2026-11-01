@@ -1,12 +1,14 @@
 ﻿<?xml version="1.0" encoding="utf-8"?>
 <SettingsBlock>
 	<ModSettings Class="ilyvion.LoadingProgress.Settings">
-		<lastLoadingModHash>449488806</lastLoadingModHash>
+		<lastLoadingModHash>-666150809</lastLoadingModHash>
 		<loadingTimes>
-			<li>53.7848511</li>
-			<li>53.7549362</li>
-			<li>50.8699074</li>
-			<li>76.1772537</li>
+			<li>103.89254</li>
+			<li>69.1464462</li>
+			<li>54.7431412</li>
+			<li>52.0004997</li>
+			<li>67.5044479</li>
+			<li>53.3625221</li>
 		</loadingTimes>
 		<loadingTimesMeasuredToMenu>True</loadingTimesMeasuredToMenu>
 	</ModSettings>

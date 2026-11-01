@@ -338,6 +338,21 @@
 				<li>Mech_Spidergirl</li>
 				<li>Mengxi_Race</li>
 				<li>Onahole_Mimic</li>
+				<li>RT_CH54_Vehicle</li>
+				<li>RT_M10_MainBattleTank</li>
+				<li>RT_M1000_HET</li>
+				<li>RT_M1070_HET</li>
+				<li>RT_M1A2SEP_MainBattleTank</li>
+				<li>RT_M2A3_Vehicle</li>
+				<li>RT_M983_HEMTT</li>
+				<li>RT_M983T</li>
+				<li>RT_TestAT</li>
+				<li>RT_Bicycle</li>
+				<li>RT_C130_Vehicle</li>
+				<li>RT_CH53E_Vehicle</li>
+				<li>RT_M1078_LMTV</li>
+				<li>RT_UH60_Vehicle</li>
+				<li>RT_MATV_Vehicle</li>
 			</keys>
 			<values>
 				<li>False</li>
@@ -656,6 +671,21 @@
 				<li>True</li>
 				<li>False</li>
 				<li>True</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
+				<li>False</li>
 				<li>False</li>
 			</values>
 		</ShowOnRace>
