@@ -15,6 +15,3836 @@
 			<keys />
 			<values />
 		</ManualMainHandRotations>
+		<GeneratedHandPositions>
+			<keys>
+				<li>AM_Weebstick</li>
+				<li>THYM_Roukanken</li>
+				<li>THYM_Hakurouken</li>
+				<li>THKK_KitchenKnife</li>
+				<li>AM_Spear68C</li>
+				<li>AM_Spear68A</li>
+				<li>AM_M5A3LT</li>
+				<li>AM_TKB68A</li>
+				<li>AM_AK68A</li>
+				<li>AM_MK68A</li>
+				<li>AM_RM68A</li>
+				<li>AM_MCX</li>
+				<li>AM_MCXC</li>
+				<li>AM_ADAR</li>
+				<li>AM_M4A</li>
+				<li>AM_M4ASOP</li>
+				<li>AM_M4C</li>
+				<li>AM_M42U</li>
+				<li>AM_AK101A</li>
+				<li>AM_ASVAL</li>
+				<li>AM_VSS</li>
+				<li>AM_DTMDR</li>
+				<li>AM_MK17A</li>
+				<li>AM_R11A</li>
+				<li>AM_SR25A</li>
+				<li>AM_Hunter</li>
+				<li>AM_M700A</li>
+				<li>AM_MK18M</li>
+				<li>AM_PKM</li>
+				<li>AM_PKP</li>
+				<li>AM_AVT</li>
+				<li>AM_MPX</li>
+				<li>AM_MPXL</li>
+				<li>AM_STM</li>
+				<li>AM_STMC</li>
+				<li>AM_APS</li>
+				<li>AM_Makarov</li>
+				<li>AM_FNHG</li>
+				<li>AM_CPHG</li>
+				<li>Gun_BeaconArrowA</li>
+				<li>MR_Gun_Turret_harpoon</li>
+				<li>MR_C_O</li>
+				<li>MR_C_AO</li>
+				<li>MR_C_AT</li>
+				<li>MR_C_ATT</li>
+				<li>MR_C_BO</li>
+				<li>MR_C_BT</li>
+				<li>MR_C_BTT</li>
+				<li>MR_C_CO</li>
+				<li>MR_C_CT</li>
+				<li>MR_HA_O</li>
+				<li>MR_HA_AO</li>
+				<li>MR_HA_AT</li>
+				<li>MR_HA_BO</li>
+				<li>MR_HA_BT</li>
+				<li>MR_CPB_O</li>
+				<li>MR_CPB_OT</li>
+				<li>MR_CPB_AO</li>
+				<li>MR_CPB_AOT</li>
+				<li>MR_CPB_AT</li>
+				<li>MR_CPB_ATT</li>
+				<li>MR_CPB_BO</li>
+				<li>MR_CPB_BOT</li>
+				<li>MR_CPB_BT</li>
+				<li>MR_CPB_BTT</li>
+				<li>MR_WH_O</li>
+				<li>MR_WH_AO</li>
+				<li>MR_WH_AT</li>
+				<li>MR_WH_ATT</li>
+				<li>MR_WH_BO</li>
+				<li>MR_WH_BT</li>
+				<li>MR_WH_BTT</li>
+				<li>MR_WH_CO</li>
+				<li>MR_WH_COT</li>
+				<li>MR_WH_CT</li>
+				<li>MR_WH_CTT</li>
+				<li>MR_BG_O</li>
+				<li>MR_BG_AO</li>
+				<li>MR_BG_AT</li>
+				<li>MR_HSI</li>
+				<li>Miho_MechWeapon_LightRocketTurret</li>
+				<li>Miho_Weapon_RifleOld_Unique</li>
+				<li>Miho_Weapon_RifleDefence_Unique</li>
+				<li>Miho_Weapon_RiflePlasma_Unique</li>
+				<li>Miho_BuildingWeapon_ShipGun</li>
+				<li>Miho_TurretGun_Flame</li>
+				<li>Miho_AbomiWeapon_MissileTurret</li>
+				<li>Miho_AbomiWeapon_DeathBlink</li>
+				<li>Miho_MechWeapon_Heavygun</li>
+				<li>Miho_MechWeapon_PlasmaHowitzer</li>
+				<li>Miho_MechWeapon_Heavygrenade</li>
+				<li>Miho_MechWeapon_MachinegunTurret</li>
+				<li>Miho_MechWeapon_HeavyAutoCannon</li>
+				<li>Miho_MechWeapon_Machinegun</li>
+				<li>Miho_MechWeapon_Rocket</li>
+				<li>Miho_MechWeapon_CluRocket</li>
+				<li>Miho_MechWeapon_Miclic</li>
+				<li>Miho_BuildingWeapon_Machinegun</li>
+				<li>Miho_BuildingWeapon_Missile</li>
+				<li>Miho_Weapon_RifleRecoillessSharp</li>
+				<li>Miho_BuildingWeapon_InfantryGun</li>
+				<li>Miho_Weapon_PowerClaw</li>
+				<li>Miho_Weapon_PowerHammer</li>
+				<li>Miho_Weapon_RingedBlade</li>
+				<li>Miho_Weapon_Tachi</li>
+				<li>Miho_Weapon_Sappertool</li>
+				<li>Miho_Weapon_PlasmaTachi</li>
+				<li>Miho_Weapon_EltexB</li>
+				<li>Miho_Weapon_EltexA</li>
+				<li>Miho_Weapon_EltexAxe</li>
+				<li>Miho_Weapon_RifleCQB</li>
+				<li>Miho_Weapon_Pistol</li>
+				<li>Miho_Weapon_RifleDefence</li>
+				<li>Miho_Weapon_RifleDefenceGrenade</li>
+				<li>Miho_Weapon_RifleMachinegun</li>
+				<li>Miho_Weapon_RifleOld</li>
+				<li>Miho_Weapon_RifleGrenade</li>
+				<li>Miho_Weapon_Shotgun</li>
+				<li>Miho_Weapon_AutoShotgun</li>
+				<li>Miho_Weapon_RiflePlasma</li>
+				<li>Miho_Weapon_SniperPlasma</li>
+				<li>Miho_Weapon_ShotgunPsychic</li>
+				<li>Miho_Weapon_RiflePsychic</li>
+				<li>Mincho_CandyCane</li>
+				<li>Mincho_MintCandy</li>
+				<li>Mincho_ChocoStick</li>
+				<li>Mincho_MintchocoPunch</li>
+				<li>Mincho_SpaceBroom</li>
+				<li>Mincho_SpaceBroom_Concentrated</li>
+				<li>Mincho_SpaceBroom_Spread</li>
+				<li>Mincho_PlateMintchocoBlade</li>
+				<li>Axolotl_Hammer</li>
+				<li>Axolotl_Mace</li>
+				<li>Axolotl_FeatherFan</li>
+				<li>Axolotl_MoeLotlCrossBow_Basic</li>
+				<li>Axolotl_MoeLotlCrossBow_Intermediate</li>
+				<li>Axolotl_MoeLotlCrossBow_Advanced</li>
+				<li>Axolotl_FallingSunBow</li>
+				<li>Axolotl_PlatinumFirearm</li>
+				<li>Axolotl_BlackGoldFirearm</li>
+				<li>Axolotl_BattlebreakerCrossbow</li>
+				<li>Axolotl_VastSeaCelestialWhaleCannon</li>
+				<li>Axolotl_Sword</li>
+				<li>Axolotl_WindWrappingSword</li>
+				<li>Axolotl_IndigoFlower</li>
+				<li>Axolotl_Rockforge_Halberd</li>
+				<li>Axolotl_Turquoise_shadow</li>
+				<li>Axolotl_Flame_VermilionBird_Machete</li>
+				<li>Axolotl_CopperCoinSword</li>
+				<li>Axolotl_SoulreaperPennon</li>
+				<li>Axolotl_CrimsonBlade</li>
+				<li>Axolotl_Bone-SpitterSpear</li>
+				<li>Moyo2_Wrench</li>
+				<li>Moyo2_Knife</li>
+				<li>Moyo2_Saw</li>
+				<li>Moyo2_CKnife</li>
+				<li>Moyo2_LMRGlaive</li>
+				<li>Moyo2_LMRFist</li>
+				<li>Moyo2_CLMREdge</li>
+				<li>Moyo2_NailGun</li>
+				<li>Moyo2_SpearGun</li>
+				<li>Moyo2_HarpoonGun</li>
+				<li>Moyo2_Gun_AbysstechRifle</li>
+				<li>Moyo2_CLMRRifle</li>
+				<li>Moyo2_CLMRSub</li>
+				<li>Moyo2_CLMRRevolver</li>
+				<li>Moyo2_CLMRArbalest</li>
+				<li>Moyo2_LMRAutoCannon</li>
+				<li>Moyo2_LMRAutoCannonOver</li>
+				<li>Moyo2_LMRAutoCannonDown</li>
+				<li>Moyo2_LMRBalista</li>
+				<li>Moyo2_LMRBalistaOver</li>
+				<li>Moyo2_LMRBalistaDown</li>
+				<li>Moyo2_LMRColider</li>
+				<li>Moyo2_LMRColiderOver</li>
+				<li>Moyo2_LMRColiderDown</li>
+				<li>Moyo2_LMRPistol</li>
+				<li>Moyo2_LMRPistolOver</li>
+				<li>Moyo2_LMRPistolDown</li>
+				<li>Moyo2_LMRRifle</li>
+				<li>Moyo2_LMRRifleOver</li>
+				<li>Moyo2_LMRRifleDown</li>
+				<li>RK_Weapon_Ballista</li>
+				<li>RK_Building_CannonTurret</li>
+				<li>RK_MagicWand</li>
+				<li>RK_Weapon_ProtoChainSword</li>
+				<li>RK_Weapon_ProtoFlameChainSword</li>
+				<li>RK_Dagger</li>
+				<li>RK_OneHanded</li>
+				<li>RK_Mace</li>
+				<li>RK_TwoHanded</li>
+				<li>RK_LongSword</li>
+				<li>RK_Spear</li>
+				<li>RK_Halberd</li>
+				<li>RK_Crossbow</li>
+				<li>RK_AutoCrossBow</li>
+				<li>RK_Weapon_Arbalest</li>
+				<li>RK_Rifle</li>
+				<li>RK_SniperRifle</li>
+				<li>RK_Weapon_SawedOff</li>
+				<li>RK_Weapon_Bolter</li>
+				<li>RK_PrototypePulseRifle</li>
+				<li>RK_Weapon_BFR</li>
+				<li>RK_Weapon_RatHolicGun</li>
+				<li>RK_Axe</li>
+				<li>RK_Cleaver</li>
+				<li>RK_Hockey</li>
+				<li>RK_Fork</li>
+				<li>RK_Weapon_Maul</li>
+				<li>RK_StrawberryBeer</li>
+				<li>RK_GiantKiller</li>
+				<li>RK_PaintTray</li>
+				<li>RK_WonderStick</li>
+				<li>RK_SignalGun</li>
+				<li>RK_Bayonet</li>
+				<li>RK_Wex</li>
+				<li>RK_Rapier</li>
+				<li>RK_Pickaxe</li>
+				<li>RK_AuxiliaryAiming</li>
+				<li>RK_MachineCrossBow</li>
+				<li>RK_AssassinKnife</li>
+				<li>RK_Pencil</li>
+				<li>RK_ChargeRifle</li>
+				<li>RK_Genocide</li>
+				<li>RK_TwoBladed</li>
+				<li>RK_Flail</li>
+				<li>RK_InfernoGrenadeLauncher</li>
+				<li>RK_AntiTank</li>
+				<li>RK_Bible</li>
+				<li>RK_HECrossbow</li>
+				<li>RK_WoodenSword</li>
+				<li>RK_AssaultRifle</li>
+				<li>RK_LMG</li>
+				<li>RK_Detonator</li>
+				<li>RKK_Gun_WarlordRocket</li>
+				<li>RKK_BloodSword</li>
+				<li>RKK_BloodTwoBladed</li>
+				<li>RKK_GoldZweiHander</li>
+				<li>RKK_Knight_Zweihander</li>
+				<li>RKK_WarHammerOfLaw</li>
+				<li>RKK_OriginDragonSword</li>
+				<li>RKK_DragonSword_Yellow</li>
+				<li>RKK_DragonSword_Red</li>
+				<li>RKK_DragonSword_Blue</li>
+				<li>RKK_DragonSword_Black</li>
+				<li>RKK_DragonSword_Orange</li>
+				<li>RKK_Scythe</li>
+				<li>RKK_Torch</li>
+				<li>RKK_SilverMoon</li>
+				<li>RKK_Weapon_MythSword</li>
+				<li>RKK_Weapon_RangerBow</li>
+				<li>RB_F_PDW</li>
+				<li>RB_F_AR</li>
+				<li>RB_F_AREC</li>
+				<li>RB_F_SG</li>
+				<li>RB_F_SGEC</li>
+				<li>RB_F_DMR</li>
+				<li>RB_F_DMREC</li>
+				<li>RB_F_HG</li>
+				<li>RB_F_HGEC</li>
+				<li>RB_F_MG</li>
+				<li>RB_F_MGEC</li>
+				<li>RB_F_AT</li>
+				<li>RB_ChargedBoltActionRifle</li>
+				<li>VV_Mead</li>
+				<li>VV_RitualLance</li>
+				<li>VV_EltexNeedle</li>
+				<li>VV_Steamthrower</li>
+				<li>VV_SnowmanLauncher</li>
+				<li>VV_ChainThunderPistol</li>
+				<li>VV_LavaShredder</li>
+				<li>VV_FroststingCrossbow</li>
+				<li>VV_ViviSpear</li>
+				<li>VV_Slingshot</li>
+				<li>VV_ShockDart</li>
+				<li>VV_ViviLongJavelin</li>
+				<li>VV_RepeatingCrossbow</li>
+				<li>VV_Gun_Peashooter</li>
+				<li>VV_Gun_Cornlauncher</li>
+				<li>Gun_YR_yinyangretrogradestone</li>
+				<li>Gun_YR_Samurai_Destroyer</li>
+				<li>YR_Red_wood</li>
+				<li>YR_WP_Bow</li>
+				<li>YR_WP_kunai</li>
+				<li>YR_WP_katana</li>
+				<li>YR_WP_Naginata</li>
+				<li>YR_WP_Spear</li>
+				<li>YR_WP_Gun</li>
+				<li>YR_WP_monokatana</li>
+				<li>YR_WP_MonoGun</li>
+				<li>YR_WP_Samurai_Destroyer</li>
+				<li>YR_WP_Turtle</li>
+				<li>YR_WP_Staff</li>
+				<li>YR_WP_Staff_BlackSnake</li>
+				<li>YR_DecoyTurret_Gun</li>
+				<li>Legacy_Rifle</li>
+				<li>Legacy_Sniper</li>
+				<li>MNTurret_BeamCannon</li>
+				<li>MN_GuardianCannon</li>
+				<li>MN_SentryCannonGun</li>
+				<li>MN_DownpourCannon</li>
+				<li>MN_GravitonCannon</li>
+				<li>MN_RepulsorCannon</li>
+				<li>Dogma_Hammer</li>
+				<li>Dogma_Rifle</li>
+				<li>Dogma_Crossbow</li>
+				<li>Dogma_Railgun</li>
+				<li>Dogma_Staff</li>
+				<li>Dogma_Blade</li>
+				<li>Dogma_InertialRifle</li>
+				<li>Gun_DistributorBeamTurret</li>
+				<li>Dogma_SwordMech</li>
+				<li>Gun_ExcavatorTurret</li>
+				<li>Gun_ExcavatorTurretB</li>
+				<li>Gun_ParticleDisruptor</li>
+				<li>Gun_ExcIncinerator</li>
+				<li>Gun_ParticleDisruptorOverchaged</li>
+				<li>InspectorTelekinetic</li>
+				<li>Epona_Weapon_EqusCalibur</li>
+				<li>Epona_Weapon_BuildingMortar</li>
+				<li>Epona_Weapon_EponaBuildingOrganGun</li>
+				<li>Epona_Weapon_EponaBuildingMonsMeg</li>
+				<li>Epona_Weapon_Alicorn</li>
+				<li>Epona_Kumis</li>
+				<li>Epona_Wagenburg_RepeaterCrossbow</li>
+				<li>Epona_Kaninchen_Mortar</li>
+				<li>Epona_Weapon_Broadsword</li>
+				<li>Epona_Weapon_Axe</li>
+				<li>Epona_Weapon_DoubleAxe</li>
+				<li>Epona_Weapon_LorraineCrossHalberd</li>
+				<li>Epona_Weapon_Claymore</li>
+				<li>Epona_Weapon_CombatAxe</li>
+				<li>Epona_Weapon_Lance</li>
+				<li>Epona_Weapon_BigLance</li>
+				<li>Epona_Weapon_Hammer</li>
+				<li>Epona_Weapon_LanceToranos</li>
+				<li>Epona_Weapon_Lancaar</li>
+				<li>Epona_Weapon_dWarfHammer</li>
+				<li>Epona_Weapon_Morningstar</li>
+				<li>Epona_Weapon_mace</li>
+				<li>Epona_Weapon_EponaLongSword</li>
+				<li>Epona_Weapon_EponaHalfSword</li>
+				<li>Epona_Weapon_broom</li>
+				<li>Epona_Weapon_Sickle</li>
+				<li>Epona_Weapon_Pickaxe</li>
+				<li>Epona_Weapon_Wrath</li>
+				<li>Epona_Weapon_TangSword</li>
+				<li>Epona_Weapon_Rapier</li>
+				<li>Epona_Weapon_Handgun</li>
+				<li>Epona_Weapon_RevolverShotgun</li>
+				<li>Epona_Weapon_Steam-poweredchainshotgun</li>
+				<li>Epona_Weapon_HandcannonShotgun</li>
+				<li>Epona_Weapon_HandcannonMortar</li>
+				<li>Epona_Weapon_SiegeArbalest</li>
+				<li>Epona_Weapon_BoarSpear</li>
+				<li>Epona_Weapon_LongRifle</li>
+				<li>Epona_Weapon_ExperimentalElectroshockHarpoonGun</li>
+				<li>Epona_Weapon_HuntingRifle</li>
+				<li>Epona_Weapon_LongCarbine</li>
+				<li>Epona_Weapon_laserrifle</li>
+				<li>Epona_Weapon_carbine</li>
+				<li>Epona_Weapon_Swashbuckler</li>
+				<li>Epona_Weapon_BulletBow</li>
+				<li>Epona_Weapon_HandgunGatling</li>
+				<li>Epona_Weapon_Mnineteenfifteen</li>
+				<li>Epona_Weapon_Vector</li>
+				<li>Epona_Weapon_RangerBow</li>
+				<li>Epona_Weapon_Broomhandle</li>
+				<li>Epona_Weapon_Book</li>
+				<li>Epona_Weapon_WindCannon</li>
+				<li>Epona_Weapon_RevolverLauncher</li>
+				<li>Epona_Weapon_SteamClaymore</li>
+				<li>Epona_Weapon_Grenade</li>
+				<li>Epona_Weapon_RecycleBazooka</li>
+				<li>Epona_Weapon_Steamlance</li>
+				<li>Epona_Weapon_Steamgatling</li>
+				<li>Epona_Weapon_Steamflak</li>
+				<li>Epona_Weapon_TachyonLance</li>
+				<li>Epona_Weapon_flak</li>
+				<li>NivarianBow_Great</li>
+				<li>Nivarian_Claymore</li>
+				<li>Nivarian_CoherentColdEmitter</li>
+				<li>Nivarian_CryoRifle</li>
+				<li>Nivarian_DisintegrationCodex</li>
+				<li>Nivarian_LGM</li>
+				<li>Nivarian_Nilock_Precision</li>
+				<li>Nivarian_Nilock_FastAim</li>
+				<li>Nivarian_Bat</li>
+				<li>Nivarian_Chalk</li>
+				<li>MeleeWeapon_LongSword_Unstoppable</li>
+				<li>Nivarian_ColdSparrow</li>
+				<li>Nivarian_Dragonbreath_MachineGun</li>
+				<li>Nivarian_Dragonbreath_MachineGun_Mortar</li>
+				<li>Nivarian_F9O</li>
+				<li>Nivarian_HeavyCryoCannon</li>
+				<li>Nivarian_HeavyKineticSniper</li>
+				<li>Nivarian_IceBreakerHammer</li>
+				<li>Nivarian_scythe</li>
+				<li>Nivarian_LightMachineGun</li>
+				<li>Nivarian_NeedleSprayer</li>
+				<li>Nivarian_NSS_DMR</li>
+				<li>Nivarian_PacifierRocketPod</li>
+				<li>MeleeWeapon_RealityBreaker</li>
+				<li>Nivarian_ScatteredLightSpear</li>
+				<li>Nivarian_Weapon_HFGauntlets</li>
+				<li>Artillery_CryoMortar</li>
+				<li>Gun_CryoTurret</li>
+				<li>Gun_NivarianGatlingTurret</li>
+				<li>Gun_NivarianDisposableSentry</li>
+				<li>Gun_NivarianWinter</li>
+				<li>Gun_HeavySMG_Harbinger</li>
+				<li>Gun_Harbinger_Cannon</li>
+				<li>Gun_HeavySMG_AttackDrone</li>
+				<li>Gun_SootherAnestheticNeedle</li>
+				<li>Gun_HeavySMG_DroneStrafting</li>
+				<li>Gun_LightSMG_supportDrone</li>
+				<li>Nivarian_Artillery_BombarrotReactor</li>
+				<li>Gun_Continuum_Interceptor</li>
+				<li>Gun_ShuttleOrbitDrone</li>
+				<li>Weapon_GrenadeFragCryo</li>
+				<li>Nivarian_FrontierRifle</li>
+				<li>Nivarian_FrostfireLantern</li>
+				<li>Nivarian_Melee_ObsidianRitualSword</li>
+				<li>Nivarian_Weapon_ObsidianWand</li>
+				<li>Nivarian_FailedMeal</li>
+				<li>Nivarian_Weapon_PrismCatawand</li>
+				<li>VenaGun_AutocannonTurret</li>
+				<li>VenaGun_AutoTurretA</li>
+				<li>VenaGun_AutoTurretB</li>
+				<li>VenaGun_AutoCannonTurretB</li>
+				<li>Gun_ToxRocket</li>
+				<li>Venarium_ToxGrenade</li>
+				<li>Venarium_MechGunI</li>
+				<li>VenariumMechGun_SuppressorTurret</li>
+				<li>VenariumMechGun_DestroyerTurret</li>
+				<li>Venarium_Pistol_Basic</li>
+				<li>Venarium_Archonsaber_Basic</li>
+				<li>Venarium_Shotgun_Basic</li>
+				<li>Venarium_HunterShotgun_Basic</li>
+				<li>Venarium_ActionRifle_Basic</li>
+				<li>Venarium_Rifle_Basic</li>
+				<li>Venarium_Submachine_Basic</li>
+				<li>Venarium_DMR_Basic</li>
+				<li>Venarium_Machinegun_Basic</li>
+				<li>Venarium_HeavyMachine_Basic</li>
+				<li>Venarium_GhostAR_Basic</li>
+				<li>Venarium_GhostDMR_Basic</li>
+				<li>Venarium_AcidShotgun_Basic</li>
+				<li>Venarium_AcidRifle_Basic</li>
+				<li>Venarium_AcidMachinegun_Basic</li>
+				<li>Venarium_Knife</li>
+				<li>Venarium_Sword</li>
+				<li>Venarium_Scythe</li>
+				<li>Venarium_GhostSword</li>
+				<li>KiiroTurretGun_AutoCrossBow</li>
+				<li>KiiroTurretGun_AutoCrossBowII</li>
+				<li>KiiroTurretGun_AutoEMPLauncher</li>
+				<li>KiiroTurretGun_AutoHE_FRAGLauncher</li>
+				<li>KiiroTurretGun_AutoSmokeLauncher</li>
+				<li>KiiroTurretGun_PT_HMG</li>
+				<li>Kiiro_GrenadeFrag</li>
+				<li>Kiiro_GrenadeSmoke</li>
+				<li>Kiiro_GrenadeFlash</li>
+				<li>Kiiro_PhantomDagger</li>
+				<li>Kiiro_Claw</li>
+				<li>Kiiro_TRWeapon_Rifle</li>
+				<li>Kiiro_TRWeapon_RifleII</li>
+				<li>Kiiro_TRWeapon_ShotGun</li>
+				<li>Kiiro_TRWeapon_SMG</li>
+				<li>Kiiro_TRWeapon_LMG</li>
+				<li>Kiiro_PTWeapon_SMG</li>
+				<li>Kiiro_PTWeapon_PrecisionRifle</li>
+				<li>Kiiro_PTWeapon_SniperRifle</li>
+				<li>Kiiro_PTWeapon_LMG</li>
+				<li>Kiiro_PTWeapon_GrenadeLauncher</li>
+				<li>Kiiro_Spear</li>
+				<li>Kiiro_DaggerAxe</li>
+				<li>Kiiro_LongHandledBlade</li>
+				<li>Kiiro_TwoHandSword</li>
+				<li>Kiiro_RecurveBow</li>
+				<li>Kiiro_HunterBow</li>
+				<li>Kiiro_LongBow</li>
+				<li>Kiiro_CrossBow</li>
+				<li>Kiiro_RepeatingCrossbow</li>
+				<li>Kiiro_ThrowingKnife</li>
+				<li>Kiiro_ThrowingCrossKnives</li>
+				<li>Kiiro_BlowGun</li>
+				<li>Kiiro_ValorSabre</li>
+				<li>Kiiro_Pickaxe</li>
+				<li>Kiiro_Axe</li>
+				<li>Kiiro_Hoe</li>
+				<li>Kiiro_Hammer</li>
+				<li>Kiiro_KitchenKnife</li>
+				<li>Kiiro_Slice</li>
+				<li>Kiiro_FishingRod</li>
+				<li>Kiiro_ExpertFishingRod</li>
+				<li>W_Weapon_HomemadeFlamethrower</li>
+				<li>W_Weapon_RF_Incinerator</li>
+				<li>Wolfein_TurretGun_C</li>
+				<li>Wolfein_TurretGun_A</li>
+				<li>Wolfein_TurretGun_B</li>
+				<li>Wolfein_TurretGun_D</li>
+				<li>Wolfein_TurretGun_E</li>
+				<li>Wolfein_RebelTurretGun_A</li>
+				<li>Wolfein_RebelTurretGun_B</li>
+				<li>Wolfein_RebelTurretGun_C</li>
+				<li>Wolfein_RebelTurretGun_D</li>
+				<li>Wolfein_AIPTTurretGun_A</li>
+				<li>Wolfein_TurretGun_G</li>
+				<li>Wolfein_TurretGun_F</li>
+				<li>Wolfein_GiantTurret</li>
+				<li>Wolfein_GiantTurret_MechineGun</li>
+				<li>W_Weapon_Drone</li>
+				<li>W_Weapon_DroneRocket</li>
+				<li>W_Weapon_Drone_Incinerator</li>
+				<li>W_Weapon_MG_Autocannon</li>
+				<li>W_Weapon_MG_HeavyChargeMinigun</li>
+				<li>W_Weapon_Melee_Baton</li>
+				<li>W_Weapon_Melee_HeavyPowerAxe</li>
+				<li>W_Weapon_Melee_HeavyMachete</li>
+				<li>W_Weapon_Melee_AlloySabre</li>
+				<li>W_Weapon_Melee_AlloyDagger</li>
+				<li>W_Weapon_Melee_HeavySabre</li>
+				<li>W_Weapon_Melee_SimpleDagger</li>
+				<li>W_Weapon_Melee_SimpleSpear</li>
+				<li>W_Weapon_Melee_SimpleMace</li>
+				<li>W_Weapon_Melee_RebelAlloyDagger</li>
+				<li>W_Weapon_Melee_AIPTChainSaw</li>
+				<li>W_Weapon_Melee_RebelPowerHammer</li>
+				<li>W_Weapon_Melee_PrototypeGunlance</li>
+				<li>W_Weapon_Melee_Sheathe</li>
+				<li>W_Weapon_Grenade_FragGrenade</li>
+				<li>W_Weapon_Grenade_GasGrenade</li>
+				<li>W_Weapon_HG_HomemadePistol</li>
+				<li>W_Weapon_HG_HeavyPistol</li>
+				<li>W_Weapon_HG_MachinePistol</li>
+				<li>W_Weapon_HG_Pistol</li>
+				<li>W_Weapon_HG_RebelPistol</li>
+				<li>W_Weapon_HG_RebelUltra-ShortRifle</li>
+				<li>W_Weapon_HG_ChargeRapidFirePistol</li>
+				<li>W_Weapon_SMG_LightSubmachineGun</li>
+				<li>W_Weapon_SMG_RebelSubmachineGun</li>
+				<li>W_Weapon_SMG_ChargeSubmachineGun</li>
+				<li>W_Weapon_AR_HomemadeRifle</li>
+				<li>W_Weapon_AR_Carbine</li>
+				<li>W_Weapon_AR_AssaultRifle</li>
+				<li>W_Weapon_AR_RebelAssaultRifle</li>
+				<li>W_Weapon_AR_ChargeAssaultRifle</li>
+				<li>W_Weapon_AR_ChargeCombatRifle</li>
+				<li>W_Weapon_AR_AIPTStungun</li>
+				<li>W_Weapon_RF_HomemadeBolt-actionRifle</li>
+				<li>W_Weapon_RF_SniperRifle</li>
+				<li>W_Weapon_RF_ChargeSniperRifle</li>
+				<li>W_Weapon_RF_HighAccuracyCannon</li>
+				<li>W_Weapon_RF_RebelSniperRifle</li>
+				<li>W_Weapon_RF_RebelHeavyRifle</li>
+				<li>W_Weapon_MG_Minigun</li>
+				<li>W_Weapon_MG_RebelLightMachineGun</li>
+				<li>W_Weapon_MG_ChargeMinigun</li>
+				<li>W_Weapon_MG_TwinChargeMinigun</li>
+				<li>W_Weapon_SG_Shotgun</li>
+				<li>W_Weapon_SG_AutomaticShotgun</li>
+				<li>W_Weapon_SG_ChargeAutomaticShotgun</li>
+				<li>W_Weapon_SG_RebelShotgun</li>
+				<li>W_Weapon_Launcher_GrenadeLauncher</li>
+				<li>W_Weapon_Launcher_TaserGun</li>
+				<li>W_Weapon_Longbow</li>
+				<li>W_Weapon_PrototypeRailBalista</li>
+				<li>W_Weapon_MissileLauncher</li>
+				<li>W_Weapon_RebelMissileLauncher</li>
+				<li>T_Tool_Melee_Chainsaw</li>
+				<li>T_Tool_Melee_BlowTorch</li>
+				<li>T_Tool_Melee_ButchersKnife</li>
+				<li>T_Tool_Melee_CordlessDrill</li>
+				<li>T_Tool_Melee_Crowbar</li>
+				<li>T_Tool_Melee_Drill</li>
+				<li>T_Tool_Melee_GardenShovel</li>
+				<li>T_Tool_Melee_Grinder</li>
+				<li>T_Tool_Melee_Scalpel</li>
+				<li>T_Tool_Melee_Spatula</li>
+				<li>T_Tool_Melee_VacuumCleaner</li>
+				<li>T_Tool_Melee_VeryLargeLadle</li>
+				<li>T_Tool_Melee_WeedingMachine</li>
+				<li>T_Tool_Melee_NailGun</li>
+				<li>AGFG_Weapon_FloatingGunLaser</li>
+				<li>AG_ChengKong_Incomplete</li>
+				<li>AG_ChengKong</li>
+				<li>MLG_GL</li>
+				<li>SG_ToxSMG</li>
+				<li>SG_ToxicspinerGun</li>
+			</keys>
+			<values>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>co.uk.epicguru.meleeanimation</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638853553973895462</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>chi.konpakuyoumu</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639200843090853016</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>chi.konpakuyoumu</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639200843090853016</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>chi.komeijikoishi</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281267653055048</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.258984387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.300000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.227734387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.229687512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.268750012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.272656262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.214062512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.266796887, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.266796887, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.292187512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.223828137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.208203137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.176953137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.243359387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.268750012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.182812512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.214062512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.239453137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.260937512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.298046887, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.272656262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.132031262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.155468762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.182812512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.186718762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.186718762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.133984387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.176953137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.241406262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.175000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.235546887, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.120312512, 0.300000012, 0)</MainHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0949218869, 0.300000012, 0)</MainHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0968750119, 0.300000012, 0)</MainHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.214062512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>xmb.ancienturbanruins.mo</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638873279928445259</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.699999988, 0.300000012, 0)</MainHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0597656369, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0864583403, 0.300000012, 0)</MainHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.201041669, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.201041669, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0656250119, 0.300000012, 0)</MainHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.201041669, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.289583355, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.289583355, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.289583355, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.289583355, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.289583355, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.289583355, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.300000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.300000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.300000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.300000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.273958355, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.284375012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.284375012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.284375012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.273958355, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.273958355, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.273958355, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.253125012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.253125012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.253125012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.0385416448, 0.300000012, 0)</MainHand>
+					<ModPackageId>vamv.maruracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639280047478679401</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.208203137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.300000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.182812512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.229687512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0656250119, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.217968762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.208203137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.208203137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.102734387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.292187512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.0691406131, 0.300000012, 0)</MainHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.208203137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0324218869, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.208203137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.241406262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.245312512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.241406262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.208203137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.200390637, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.184765637, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0812500119, 0.300000012, 0)</MainHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0480468869, 0.300000012, 0)</MainHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.186718762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.186718762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.300000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.270703137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.274609387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.225781262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.292187512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.229687512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.294140637, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.167187512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.300000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>miho.fortifiedoutremer</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638925014723911485</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>sutsutman.minchothemintchocoslimeharver</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276637684994932</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>sutsutman.minchothemintchocoslimeharver</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276637684994932</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>sutsutman.minchothemintchocoslimeharver</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276637684994932</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>sutsutman.minchothemintchocoslimeharver</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276637684994932</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.288281262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>sutsutman.minchothemintchocoslimeharver</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276637684994932</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.288281262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>sutsutman.minchothemintchocoslimeharver</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276637684994932</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.288281262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>sutsutman.minchothemintchocoslimeharver</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276637684994932</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>sutsutman.minchothemintchocoslimeharver</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276637684994932</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>hentailoliteam.axolotl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638924991759244275</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>hentailoliteam.axolotl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638924991759244275</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>hentailoliteam.axolotl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638924991759244275</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.227734387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>hentailoliteam.axolotl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638924991759244275</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.294140637, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>hentailoliteam.axolotl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638924991759244275</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.290234387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>hentailoliteam.axolotl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638924991759244275</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.288281262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>hentailoliteam.axolotl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638924991759244275</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.282421887, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>hentailoliteam.axolotl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638924991759244275</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.114453137, 0.300000012, 0)</MainHand>
+					<ModPackageId>hentailoliteam.axolotl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638924991759244275</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.286328137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>hentailoliteam.axolotl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638924991759244275</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.286328137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>hentailoliteam.axolotl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638924991759244275</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>hentailoliteam.axolotl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638924991759244275</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>hentailoliteam.axolotl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638924991759244275</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>hentailoliteam.axolotl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638924991759244275</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>hentailoliteam.axolotl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638924991759244275</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>hentailoliteam.axolotl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638924991759244275</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>hentailoliteam.axolotl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638924991759244275</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>hentailoliteam.axolotl.factionexpand</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638862780051310170</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>hentailoliteam.axolotl.factionexpand</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638862780051310170</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>hentailoliteam.axolotl.factionexpand</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638862780051310170</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>hentailoliteam.axolotl.factionexpand</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638862780051310170</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0226562619, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.186718762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.124218762, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.210156262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.233593762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.112500012, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.104687512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0363281369, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.122265637, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.122265637, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.155468762, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.122265637, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0949218869, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0949218869, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.0203124881, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.0203124881, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.288281262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.288281262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>nemonian.my2</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281190825130889</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.229687512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.268750012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0968750119, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.155468762, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.276562512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.186718762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.300000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0851562619, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0500000119, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.169140637, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.237500012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.000781238079, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.120312512, 0.300000012, 0)</MainHand>
+					<ModPackageId>solaris.ratkinracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639276638976273789</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.192578137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.110546887, 0.300000012, 0)</MainHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.300000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.135937512, 0.300000012, 0)</MainHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0656250119, 0.300000012, 0)</MainHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.296093762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.300000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.296093762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.300000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.157421887, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.276562512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.300000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0812500119, 0.300000012, 0)</MainHand>
+					<ModPackageId>bbb.ratkinweapon.morefailure</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279128867751244</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.287304699, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>rkk.ratknights.core</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281193774300561</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rkk.ratknights.core</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281193774300561</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rkk.ratknights.core</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281193774300561</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rkk.ratknights.core</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281193774300561</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rkk.ratknights.core</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281193774300561</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rkk.ratknights.core</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281193774300561</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rkk.ratknights.core</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281193774300561</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rkk.ratknights.core</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281193774300561</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rkk.ratknights.core</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281193774300561</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rkk.ratknights.core</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281193774300561</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rkk.ratknights.core</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281193774300561</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rkk.ratknights.core</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281193774300561</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rkk.ratknights.core</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281193774300561</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rkk.ratknights.core</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281193774300561</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rkk.ratknights.core</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281193774300561</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.0886718631, 0.300000012, 0)</MainHand>
+					<ModPackageId>rkk.ratknights.core</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281193774300561</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.100390613, 0.300000012, 0)</MainHand>
+					<ModPackageId>rkk.ratknights.core</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281193774300561</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.190625012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>runnelatki.rabbieracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279804173499625</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.284375012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>runnelatki.rabbieracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279804173499625</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.284375012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>runnelatki.rabbieracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279804173499625</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.276562512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>runnelatki.rabbieracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279804173499625</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.276562512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>runnelatki.rabbieracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279804173499625</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.209375009, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>runnelatki.rabbieracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279804173499625</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.209375009, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>runnelatki.rabbieracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279804173499625</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.000781238079, 0.300000012, 0)</MainHand>
+					<ModPackageId>runnelatki.rabbieracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279804173499625</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.000781238079, 0.300000012, 0)</MainHand>
+					<ModPackageId>runnelatki.rabbieracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279804173499625</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.195312515, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>runnelatki.rabbieracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279804173499625</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.195312515, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>runnelatki.rabbieracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279804173499625</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.267187506, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>runnelatki.rabbieracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279804173499625</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.282421887, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>runnelatki.rabbieracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639279804173499625</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>gguake.race.vivi</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274996764398452</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>gguake.race.vivi</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274996764398452</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.167187512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>gguake.race.vivi</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274996764398452</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.225781262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>gguake.race.vivi</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274996764398452</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.245312512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>gguake.race.vivi</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274996764398452</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.163281262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>gguake.race.vivi</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274996764398452</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.241406262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>gguake.race.vivi</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274996764398452</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.300000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>gguake.race.vivi</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274996764398452</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>gguake.race.vivi</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274996764398452</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.210156262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>gguake.race.vivi</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274996764398452</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.110156238, 0.300000012, 0)</MainHand>
+					<ModPackageId>gguake.race.vivi</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274996764398452</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.253125012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>gguake.race.vivi</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274996764398452</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.296093762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>gguake.race.vivi</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274996764398452</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0578125119, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>gguake.race.vivi</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274996764398452</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.121874988, 0.300000012, 0)</MainHand>
+					<ModPackageId>gguake.race.vivi</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274996764398452</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.699999988, 0.300000012, 0)</MainHand>
+					<ModPackageId>rooandgloomy.yuranracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639294080016660962</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.143750012, 0.300000012, 0)</MainHand>
+					<ModPackageId>rooandgloomy.yuranracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639294080016660962</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rooandgloomy.yuranracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639294080016660962</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.155468762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>rooandgloomy.yuranracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639294080016660962</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.114062488, 0.300000012, 0)</MainHand>
+					<ModPackageId>rooandgloomy.yuranracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639294080016660962</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rooandgloomy.yuranracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639294080016660962</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rooandgloomy.yuranracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639294080016660962</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.120312512, 0.300000012, 0)</MainHand>
+					<ModPackageId>rooandgloomy.yuranracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639294080016660962</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.225781262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>rooandgloomy.yuranracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639294080016660962</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rooandgloomy.yuranracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639294080016660962</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.225781262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>rooandgloomy.yuranracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639294080016660962</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.253125012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>rooandgloomy.yuranracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639294080016660962</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>rooandgloomy.yuranracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639294080016660962</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.264843762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>rooandgloomy.yuranracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639294080016660962</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.264843762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>rooandgloomy.yuranracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639294080016660962</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.699999988, 0.300000012, 0)</MainHand>
+					<ModPackageId>rooandgloomy.yuranracemod</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639294080016660962</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.300000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.276562512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.699999988, 0.300000012, 0)</MainHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0304687619, 0.300000012, 0)</MainHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.00468748808, 0.300000012, 0)</MainHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.202343762, 0.300000012, 0)</MainHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0519531369, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0519531369, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.243359387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.243359387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.270703137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.296093762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.231640637, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0187500119, 0.300000012, 0)</MainHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.190625012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.204296887, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.155468762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.208203137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.155468762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.699999988, 0.300000012, 0)</MainHand>
+					<ModPackageId>asel.monolynrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639274680272170884</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0636718869, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.0691406131, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.200390637, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.292187512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.200390637, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.233593762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.239453137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.163281262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.290234387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.290234387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.292187512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.0632812381, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.294140637, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.260156274, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.292187512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.294140637, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.28125, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.151562512, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.212109387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.128125012, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.264843762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.300000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.239453137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.294140637, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.300000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.171093762, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.264843762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.292187512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.0593749881, 0.300000012, 0)</MainHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.290234387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.258984387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.296093762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.272656262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.290234387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.239453137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>epona.eponadynasticrise</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281223066546442</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.0896484256, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0650000125, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.249218762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.194531262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.249218762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.199414074, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.199414074, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.268750012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.251171887, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0441406369, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.249707043, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.286328137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.290234387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.175000012, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.227734387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.253125012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.247265637, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.101757824, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.0144531131, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.182812512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0441406369, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.220898449, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.253125012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.699999988, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.253125012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.253125012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.253125012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.253125012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.184765637, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.296093762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.253125012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0324218869, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.280468762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0558593869, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.274609387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.276562512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.171093762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>keeptpa.nivarianrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639305005924058090</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0226562619, 0.300000012, 0)</MainHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.0847656131, 0.300000012, 0)</MainHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.110156238, 0.300000012, 0)</MainHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.251171887, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0929687619, 0.300000012, 0)</MainHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0714843869, 0.300000012, 0)</MainHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.699999988, 0.300000012, 0)</MainHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.699999988, 0.300000012, 0)</MainHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.0535156131, 0.300000012, 0)</MainHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0128906369, 0.300000012, 0)</MainHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.276562512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.204296887, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.286328137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.282421887, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.290234387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.212109387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.292187512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.288281262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.239453137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.300000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.286328137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.288281262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.286328137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.296093762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>yukishiro.venariumrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281623676406567</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.159375012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.159375012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0421875119, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0968750119, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0421875119, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.143750012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.272656262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.245312512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.245312512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.292187512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.188671887, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.145703137, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.227734387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.288281262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.137890637, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.286328137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.241406262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.284375012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.288281262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.268750012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.288281262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.129687488, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.0749999881, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.264843762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.188671887, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.188671887, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.0896484256, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.186718762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0802734494, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirorace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911547765459</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>ancot.kiirostoryeventsexpanded</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>638854911519762695</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.296093762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.296093762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0792968869, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0187500119, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.00898438692, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0734375119, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.116406262, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0187500119, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.00898438692, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0187500119, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.116406262, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.00898438692, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.00898438692, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0558593869, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.0625, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.0625, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.699999988, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.699999988, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.699999988, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.164257824, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.137890637, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.120312512, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.114453137, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0382812619, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0753906369, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.00703126192, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.00898438692, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.00312501192, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0578125119, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0226562619, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0578125119, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0968750119, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.141796887, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.176953137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.157421887, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.153515637, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.173046887, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.171093762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.149609387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.276562512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.260937512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.274609387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.274609387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.0416949391, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.280468762, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.138534606, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.255078137, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.231640637, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.257031262, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.135937512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.214062512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.159375012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.184765637, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.196484387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.229687512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.00703126192, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.0789062381, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.159375012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.274609387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.274609387, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.175000012, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(0.00859373808, 0.300000012, 0)</MainHand>
+					<ModPackageId>melondove.wolfeinrace</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639297148344133992</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.260937512, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>hailuan.angel</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281914504653853</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>hailuan.angel</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281914504653853</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.25, 0.300000012, 0)</MainHand>
+					<ModPackageId>hailuan.angel</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639281914504653853</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.217187509, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>kokodayo.mlgreturn</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639283743263686775</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.268888891, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>kokodayo.mgmechspidergirl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639283743277787819</AboutFileLastWriteTimeUtcTicks>
+				</li>
+				<li>
+					<MainHand>(-0.183881253, 0.300000012, -0.0500000007)</MainHand>
+					<SecHand>(0.200000003, -0.100000001, -0.0500000007)</SecHand>
+					<ModPackageId>kokodayo.mgmechspidergirl</ModPackageId>
+					<AboutFileLastWriteTimeUtcTicks>639283743277787819</AboutFileLastWriteTimeUtcTicks>
+				</li>
+			</values>
+		</GeneratedHandPositions>
 		<ManualOffHandRotations>
 			<keys />
 			<values />

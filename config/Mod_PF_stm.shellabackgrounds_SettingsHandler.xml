@@ -9,6 +9,7 @@
 				<li>Shella_Odyssey_NSFW</li>
 				<li>Race_Moosesian_Crowju</li>
 				<li>Nivarian_ShellaBG</li>
+				<li>Nivarian_ShellaBG2</li>
 				<li>Shella_Royalty</li>
 				<li>Shella_Royalty_NSFW</li>
 				<li>Race_Erica_Aquila_Maru_NSFW</li>
@@ -53,6 +54,7 @@
 				<li>MenuBG_Odyssey_NSFW</li>
 				<li>MenuBG_Moosesian_Crowju_NSFW</li>
 				<li>Nivarian/Menu/menu_bg</li>
+				<li>Nivarian/Menu/menu_bg2</li>
 				<li>MenuBG_Royalty</li>
 				<li>MenuBG_Royalty_NSFW</li>
 				<li>MenuBG_Erica_Aquila_Maru_NSFW</li>
@@ -99,6 +101,7 @@
 				<li>Shella_Odyssey_NSFW</li>
 				<li>Race_Moosesian_Crowju</li>
 				<li>Nivarian_ShellaBG</li>
+				<li>Nivarian_ShellaBG2</li>
 				<li>Shella_Royalty</li>
 				<li>Shella_Royalty_NSFW</li>
 				<li>Race_Erica_Aquila_Maru_NSFW</li>
@@ -138,6 +141,7 @@
 				<li>Shella_Solark_NSFW</li>
 			</keys>
 			<values>
+				<li>stm.ShellaBackgrounds</li>
 				<li>stm.ShellaBackgrounds</li>
 				<li>stm.ShellaBackgrounds</li>
 				<li>stm.ShellaBackgrounds</li>
